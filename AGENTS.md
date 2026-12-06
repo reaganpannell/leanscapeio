@@ -1,0 +1,2 @@
+# Agent rules
+- Security, data protection and architecture follow docs/security/BASELINE.md (the shared Secure Build Baseline, identical in every Leanscape/Essura repo): read it before any change to sign-in, roles, personal data, AI, storage, email, third parties or hosting, and keep the app register docs/security/<app>-assessment.md current (data inventory, processors, AI features, accepted gaps) — so the app can pass a client intake review (e.g. UNHCR ITS: security review, DPIA, Architecture Review Board) without rework.
